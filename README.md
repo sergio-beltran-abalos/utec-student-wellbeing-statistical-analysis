@@ -59,7 +59,7 @@ Only **22.4% (45/201)** of surveyed students used the wellbeing service despite 
 
 ## Probabilistic Modeling & Bayes' Theorem
 
-We evaluated two core event pairs using empirical contingency tables, independence checks ($P(A \cap B) \neq P(A)P(B)$), and **Bayes' Theorem**:
+We evaluated two core event pairs using empirical contingency tables, independence checks (`P(A ∩ B) ≠ P(A)·P(B)`), and **Bayes' Theorem**:
 
 | Experiment | Event Definitions | Marginal Probabilities | Joint $P(X \cap Y)$ | Conditional & Bayes Results | Independence Check |
 | :--- | :--- | :--- | :---: | :--- | :---: |
